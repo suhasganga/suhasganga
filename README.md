@@ -19,4 +19,4 @@ suhas@dubai:~$ ping suhas
 reply from suhasganga.com
 ```
 
-[![Website](https://img.shields.io/badge/suhasganga.com-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://suhasganga.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suhas-ganga-03b456224/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:suhasganga@gmail.com)
+[![Website](https://img.shields.io/badge/suhasganga.com-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://suhasganga.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suhasganga/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:suhasganga@gmail.com)
